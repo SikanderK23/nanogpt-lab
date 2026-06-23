@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pt
+*.pkl
+data/input.txt
+runs/smoke_*/
+runs/timing_test/
+.DS_Store

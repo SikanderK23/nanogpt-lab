@@ -1,0 +1,85 @@
+{
+  "run_name": "rope",
+  "pos_encoding": "rope",
+  "params_millions": 3.148,
+  "best_val_loss": 2.5063700675964355,
+  "best_val_ppl": 12.260344965556559,
+  "best_val_bpc": 3.6159276671539136,
+  "config": {
+    "vocab_size": 65,
+    "block_size": 128,
+    "n_layer": 4,
+    "n_head": 4,
+    "n_kv_head": 4,
+    "n_embd": 256,
+    "dropout": 0.0,
+    "bias": false,
+    "pos_encoding": "rope",
+    "rope_theta": 10000.0
+  },
+  "args": {
+    "pos_encoding": "rope",
+    "n_layer": 4,
+    "n_head": 4,
+    "n_kv_head": 4,
+    "n_embd": 256,
+    "block_size": 128,
+    "dropout": 0.0,
+    "batch_size": 32,
+    "max_iters": 70,
+    "warmup": 12,
+    "lr": 0.0003,
+    "min_lr": 3e-05,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "eval_interval": 35,
+    "eval_iters": 10,
+    "seed": 1337,
+    "run_name": "rope",
+    "out_dir": "runs"
+  },
+  "history": [
+    {
+      "iter": 0,
+      "train": {
+        "loss": 4.216434001922607,
+        "perplexity": 67.79130907006045,
+        "bits_per_char": 6.083028424809352
+      },
+      "val": {
+        "loss": 4.216958522796631,
+        "perplexity": 67.82687635382102,
+        "bits_per_char": 6.083785148473148
+      },
+      "tok_per_sec": 0.0
+    },
+    {
+      "iter": 35,
+      "train": {
+        "loss": 2.585631847381592,
+        "perplexity": 13.271672112567376,
+        "bits_per_char": 3.7302782437819917
+      },
+      "val": {
+        "loss": 2.5978236198425293,
+        "perplexity": 13.434467685953932,
+        "bits_per_char": 3.747867253451033
+      },
+      "tok_per_sec": 10130.316170535441
+    },
+    {
+      "iter": 70,
+      "train": {
+        "loss": 2.49937105178833,
+        "perplexity": 12.174834211958348,
+        "bits_per_char": 3.6058302217564564
+      },
+      "val": {
+        "loss": 2.5063700675964355,
+        "perplexity": 12.260344965556559,
+        "bits_per_char": 3.6159276671539136
+      },
+      "tok_per_sec": 9294.644585959693
+    }
+  ]
+}
